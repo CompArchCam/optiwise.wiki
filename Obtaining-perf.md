@@ -10,7 +10,7 @@ which will produce output such as `linux-generic/jammy-updates...` or `linux-gen
 | --- | --- |
 | `linux-generic/...` | `sudo apt install linux-tools-generic` |
 | `linux-generic-hwe-20.04/...` | `sudo apt install linux-tools-generic-hwe-20.04` |
-| `linux-generic-hwe-22.04/...` | `sudo apt install linux-tools-generic-hwe-20.04` |
+| `linux-generic-hwe-22.04/...` | `sudo apt install linux-tools-generic-hwe-22.04` |
 
 
 You can test if you have the right version by simply invoking `perf`. If it's wrong the output will look something like:
